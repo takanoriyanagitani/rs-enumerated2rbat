@@ -1,0 +1,10 @@
+[package]
+name = "rs-enumerated2rbat"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies.arrow]
+version = "56"
+default-features = false
+features = [
+]
